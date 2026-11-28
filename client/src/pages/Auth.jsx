@@ -1,0 +1,9 @@
+import { useState } from 'react';
+import { Link,useNavigate } from 'react-router-dom';
+import { useAuth } from '../context/AuthContext';
+export default function Auth({mode}) {
+ const register=mode==='register',[name,setName]=useState(''),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[error,setError]=useState(''),[busy,setBusy]=useState(false);
+ const {login,register:signup}=useAuth(),navigate=useNavigate();
+ const submit=async e=>{e.preventDefault();setBusy(true);setError('');try{if(register)await signup(name,email,password);else await login(email,password);navigate('/find')}catch(e){setError(e.response?.data?.message||'Something went wrong')}finally{setBusy(false)}};
+ return <main className="auth-page"><form className="auth-card" onSubmit={submit}><span className="eyebrow">{register?'GET STARTED':'WELCOME BACK'}</span><h1>{register?'Create your account':'Sign in'}</h1><p className="muted">{register?'Start finding smarter parking today.':'Sign in to manage your parking reservations.'}</p>{register&&<label>Full name<input required value={name} onChange={e=>setName(e.target.value)} placeholder="Your name"/></label>}<label>Email address<input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="you@example.com"/></label><label>Password<input type="password" required minLength="8" value={password} onChange={e=>setPassword(e.target.value)} placeholder="At least 8 characters"/></label>{error&&<p className="error">{error}</p>}<button disabled={busy} className="btn btn-primary btn-full">{busy?'Please wait...':register?'Create account':'Log in'}</button><p className="auth-switch">{register?'Already have an account?':'New to ParkWise?'} <Link to={register?'/login':'/register'}>{register?'Log in':'Create an account'}</Link></p></form></main>;
+}
