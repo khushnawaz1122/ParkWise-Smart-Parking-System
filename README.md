@@ -1,54 +1,189 @@
-# Smart Parking Spot Finding System
+# 🚗 ParkWise – Smart Parking Spot Finding System
 
-Full-stack college project built with React + Vite, Node.js + Express, MongoDB + Mongoose, JWT authentication, and Leaflet/OpenStreetMap.
+ParkWise is a smart parking management web application that helps users find available parking locations, view parking details, and book parking spaces online. It also provides an admin dashboard to manage parking locations and bookings.
 
-## Requirements
-- Node.js 20+
-- MongoDB Community Server or a MongoDB Atlas connection string
-- npm
+## ✨ Features
 
-## 1. Configure the backend
+### 👤 User Features
+- User Registration and Login
+- Secure Authentication
+- Find Parking Locations
+- Interactive Map Integration
+- View Parking Details
+- Book Parking Spaces
+- View My Bookings
+
+### 🛠️ Admin Features
+- Admin Dashboard
+- Manage Parking Locations
+- View Total Bookings
+- Manage User Bookings
+- Monitor Parking Activities
+
+## 🧰 Technologies Used
+
+### Frontend
+- React.js
+- Vite
+- React Router DOM
+- React Leaflet
+- Leaflet
+- Lucide React
+- Axios
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+
+## 📁 Project Structure
+
+```text
+ParkWise/
+│
+├── client/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   ├── api.js
+│   │   └── styles.css
+│   ├── package.json
+│   └── .env.example
+│
+├── server/
+│   ├── src/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   └── index.js
+│   ├── seed.js
+│   ├── package.json
+│   └── .env.example
+│
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/khushnawaz1122/ParkWise-Smart-Parking-System.git
+```
+
+```bash
+cd ParkWise-Smart-Parking-System
+```
+
+### 2. Backend Setup
+
 ```bash
 cd server
-cp .env.example .env
-```
-Edit `server/.env` and set `MONGO_URI` and a long random `JWT_SECRET`.
-
-## 2. Install and start the backend
-```bash
 npm install
+```
+
+Create a `.env` file inside the `server` folder:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+CLIENT_URL=http://localhost:5173
+```
+
+Add your own MongoDB Atlas connection string and a strong JWT secret.
+
+### 3. Seed Sample Parking Data
+
+```bash
 npm run seed
+```
+
+### 4. Start Backend Server
+
+```bash
 npm run dev
 ```
-API runs at `http://localhost:5000`. The seed command creates sample parking locations and a demo administrator.
 
-Demo admin:
-- Email: `admin@parking.local`
-- Password: `Admin123!`
+Backend runs at:
 
-Change this password and secret before using the project beyond a local demo.
+```text
+http://localhost:5000
+```
 
-## 3. Install and start the React frontend
-Open another terminal:
+### 5. Frontend Setup
+
+Open a new terminal:
+
 ```bash
 cd client
-cp .env.example .env
 npm install
+```
+
+Create a `.env` file inside the `client` folder:
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+Start the frontend:
+
+```bash
 npm run dev
 ```
-Open the URL printed by Vite (normally `http://localhost:5173`).
 
-## Features
-- Register and sign in with JWT authentication
-- Search parking places and view availability
-- Interactive OpenStreetMap map with Leaflet
-- View slot status and reserve an available slot
-- View and cancel your own bookings
-- Admin dashboard to add locations, add slots, and view/cancel bookings
-- Server-side booking conflict checks
+Frontend runs at:
 
-## Notes
-- Availability is updated when bookings are created/cancelled; this is not connected to physical sensors.
-- Map markers use sample coordinates in Kolkata. Replace them with real, verified coordinates for your deployment.
-- This demo does not process real payments.
-- For production, add HTTPS, rate limiting, email verification, stronger validation, audit logs, backups, and secure admin provisioning.
+```text
+http://localhost:5173
+```
+
+## 🔗 API Routes
+
+| Route | Description |
+|---|---|
+| `/api/health` | API Health Check |
+| `/api/auth` | Authentication |
+| `/api/parking` | Parking Locations |
+| `/api/bookings` | Booking Management |
+| `/api/admin` | Admin Operations |
+
+## 🗄️ Database
+
+ParkWise uses MongoDB Atlas to store application data.
+
+Main database models:
+- User
+- Parking
+- Booking
+
+## 🔐 Security Notes
+
+- Keep environment variables private.
+- Never upload `.env` files.
+- Use a strong JWT secret.
+- Never publish database credentials.
+
+## 🚀 Future Improvements
+
+- Online Payment Integration
+- Real-time Parking Availability
+- Advanced Search and Filters
+- Booking History and Analytics
+- Email Notifications
+
+## 👨‍💻 Developer
+
+**Project Name:** ParkWise – Smart Parking Spot Finding System
+
+**GitHub:** [khushnawaz1122](https://github.com/khushnawaz1122)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star on GitHub!
