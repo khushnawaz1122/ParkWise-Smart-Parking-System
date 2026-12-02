@@ -7,13 +7,13 @@
 
 ### Team Members
 
-| Member | Name (Demo) | Roll Number (Demo) | Responsibility |
+| Member | Name  | Roll Number  | Responsibility |
 |---|---|---|---|
-| 1 | Rahul Sharma | 101 | Project Management & Frontend |
-| 2 | Arjun Das | 102 | React UI Development |
-| 3 | Priya Singh | 103 | Backend Development |
-| 4 | Sneha Roy | 104 | Database Management |
-| 5 | Amit Kumar | 105 | Testing & Documentation |
+| 1 | Subhankar Jana | 25102410218 | Project Management & Frontend |
+| 2 | Kazi Mofijul Islam | 25102410219 | React UI Development |
+| 3 | Khushnawaz Ahmed | 25102410225 | Backend Development |
+| 4 | Md. Hasnain Ansari | 25102410213 | Database Management |
+| 5 | Shatadru Sarkar |  | Testing & Documentation |
 
 ### Individual Contributions
 
