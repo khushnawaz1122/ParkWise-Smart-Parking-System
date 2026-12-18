@@ -7,13 +7,9 @@
 
 ### Team Members
 
-| Member | Name  | Roll Number  | Responsibility |
+| Member | Name  | Roll Number  |
 |---|---|---|---|
-| 1 | Subhankar Jana | 25102410218 | Project Management & Frontend |
-| 2 | Kazi Mofijul Islam | 25102410219 | React UI Development |
-| 3 | Khushnawaz Ahmed | 25102410225 | Backend Development |
-| 4 | Md. Hasnain Ansari | 25102410213 | Database Management |
-| 5 | Shatadru Sarkar |  | Testing & Documentation |
+| 1 | Md Ikbal Ansari | 25102410191 |
 
 ### Individual Contributions
 
